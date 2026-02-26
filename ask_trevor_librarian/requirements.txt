@@ -1,0 +1,23 @@
+# Ask Trevor – Documents Librarian Agent – PROMPT 5 (PDF only)
+
+# LangChain
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-core>=0.3.0
+
+# OpenAI (GPT-4o-mini with vision)
+openai>=1.40.0
+
+# PDF — text + table extraction
+pdfplumber>=0.11.0
+
+# PDF — page rendering (for vision + OCR)
+pdf2image>=1.17.0       # Wraps poppler
+Pillow>=10.0.0
+
+# OCR fallback for scanned / image PDFs
+pytesseract>=0.3.10     # Python wrapper for Tesseract
+# System dependency: sudo apt install tesseract-ocr poppler-utils
+
+# Pydantic v2 (used by LangChain)
+pydantic>=2.0.0
