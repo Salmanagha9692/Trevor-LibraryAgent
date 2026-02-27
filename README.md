@@ -150,7 +150,7 @@ AskTrevor/                    ← project root
     └── prompt5/
 ```
 
-**From the `ask_trevor_librarian` folder:**
+**From the Root folder:**
 
 ```bash
 cd ask_trevor_librarian
